@@ -485,6 +485,17 @@
     "libVer": "1.0.0",
     "md5": "",
     "disableTest": true
+  },
+    {
+    "name": "Royal Road",
+    "fileName": "royalroad",
+    "imageURL": "https://github.com/shosetsuorg/extensions/raw/dev/icons/Tintan.png",
+    "id": 14446,
+    "lang": "en",
+    "ver": "0.1.0",
+    "libVer": "1.0.0",
+    "md5": "",
+    "disableTest": true
   }
   ]
 }
